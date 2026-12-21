@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Plassio — The Collector's Salon
 
-# Run and deploy your AI Studio app
+An ultra-luxury editorial commerce web application for rare collectibles, featuring curated storytelling, auctions, private treaty listings, and an AI-powered concierge chat built with **React**, **TypeScript**, **Vite**, and **Google Gemini** (`@google/genai`).
 
-This contains everything you need to run your app locally.
+## Features & Pages
 
-View your app in AI Studio: https://ai.studio/apps/drive/1KzJ_EatXK3W2OG_tB8OvXWgVIhrO0cOU
+- **Editorial Landing:** `Hero`, `Spotlight`, `Collections`, `Auction`, and `Atelier` showcase sections.
+- **Interactive Pages** (`components/pages/`):
+  - `AuctionsPage` — Live/curated auction listings.
+  - `ProductDetail` — Detailed collectible view.
+  - `PrivateTreaty`, `Valuations`, `Vault`, `Membership`, `Booking`, `Legal`, and `Sitemap`.
+- **AI Concierge Chat** (`components/ConciergeChat.tsx`) — Powered by `@google/genai`.
+- **Client Storage** (`services/storage.ts`) — Local state persistence utilities.
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js (v18+ recommended)
+- A Google Gemini API key (required for the concierge chat)
+
+### Setup & Run
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Create a `.env.local` file with your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+3. Start the dev server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript 5.8, Lucide Icons
+- **Build Tool:** Vite 6
+- **AI SDK:** `@google/genai`
